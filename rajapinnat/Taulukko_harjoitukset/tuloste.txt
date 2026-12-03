@@ -1,0 +1,35 @@
+Tietotyyppi: object
+Koko bookArray:
+[
+  {
+    id_book: 1,
+    name: 'Tuntematon sotilas',
+    author: 'Vaino Linna',
+    isbn: '978-951-0-11111-1'
+  },
+  {
+    id_book: 2,
+    name: 'Sinuhe egyptilainen',
+    author: 'Mika Waltari',
+    isbn: '978-951-0-22222-2'
+  },
+  {
+    id_book: 3,
+    name: 'Puhdistus',
+    author: 'Sofi Oksanen',
+    isbn: '978-951-0-33333-3'
+  }
+]
+Ensimmainen rivi:
+{
+  id_book: 1,
+  name: 'Tuntematon sotilas',
+  author: 'Vaino Linna',
+  isbn: '978-951-0-11111-1'
+}
+Ensimmaisen kirjan nimi: Tuntematon sotilas
+Rivien maara: 3
+Kaikkien kirjojen nimet:
+Tuntematon sotilas
+Sinuhe egyptilainen
+Puhdistus
